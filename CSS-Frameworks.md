@@ -28,7 +28,7 @@ Tailwind is perhaps as much a _movement_ as it is a framework.
 
 
  
-## -  Materialize
+## Materialize
 https://materializecss.com/
 
 Materialize CSS framework is based on Google’s Material Design principles. It emphasizes bold visual design and UX-focused animation (motion).

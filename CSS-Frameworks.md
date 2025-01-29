@@ -15,7 +15,6 @@ Key features:
 - Extensive documentation
 
 
-
 ## Tailwind CSS
 
 https://tailwindcss.com/
@@ -23,5 +22,19 @@ https://tailwindcss.com/
 It is a **utility-first CSS framework.**
 
 Tailwind is perhaps as much a _movement_ as it is a framework.
+- Building complex components from a constrained set of primitive utilities. https://tailwindcss.com/docs/styling-with-utility-classes
+- Responsive design https://tailwindcss.com/docs/responsive-design
+- [Daisy UI](https://daisyui.com/) It is a plugin that builds on-top of Tailwind CSS giving you a set of classes that feels more reminiscent of Bootstrap. DaisyUI adds component class names to Tailwind CSS (make websites faster)   https://daisyui.com/
+
+
+ 
+### -  Materialize
+https://materializecss.com/
+
+Materialize CSS framework is based on Google’s Material Design principles. It emphasizes bold visual design and UX-focused animation (motion).
+
+
+
+
 
 

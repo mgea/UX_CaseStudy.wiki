@@ -25,6 +25,6 @@ guide: [CSS Grid Layout Guide](https://css-tricks.com/snippets/css/complete-guid
 
 Flexbox  = Flexible Box Layout module
 
-![](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg))
+![](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg)
 
 

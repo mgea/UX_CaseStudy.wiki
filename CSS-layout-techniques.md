@@ -27,4 +27,6 @@ Flexbox  = Flexible Box Layout module
 
 ![](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg)
 
+Guide: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+SheatSheet: https://css-tricks.com/wp-content/uploads/2022/02/css-flexbox-poster.png
 

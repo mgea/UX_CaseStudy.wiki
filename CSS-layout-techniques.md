@@ -1,5 +1,21 @@
 Técnicas de diseño de layout CSS: 
 
+
+## Box-Model 
+
+
+![hicks 3d css box model - kobak pont org](https://kobak.org/wp-content/uploads/2007/10/3d-box-model.png)
+
+- **Content (_contenido_):** Se trata del contenido HTML del elemento (las palabras de un párrafo, una imagen, el texto de una lista de elementos, etc.)
+- **Padding (_relleno_):** Espacio libre opcional existente entre el contenido y el borde.
+- **Border (_borde_):** Línea que encierra el contenido y el padding.
+- **Margin (_margen_):** Separación opcional existente entre la caja y el resto de las cajas adyacentes.
+
+https://bootcamp.laboratoria.la/es/topics/css/css/boxmodel-and-display
+
+Codepen: Interactive Box-model demo https://codepen.io/psande/pen/nKOJyX
+
+
 ## Posicionamiento 
 
 Ubicar elementos: 

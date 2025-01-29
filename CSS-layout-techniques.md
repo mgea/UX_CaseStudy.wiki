@@ -1,7 +1,7 @@
 Técnicas de diseño de layout CSS: 
 
 
-## Box-Model 
+## CSS Box-Model 
 
 
 ![hicks 3d css box model - kobak pont org](https://kobak.org/wp-content/uploads/2007/10/3d-box-model.png)

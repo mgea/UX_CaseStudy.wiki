@@ -6,7 +6,7 @@ Layout: El arte de **organizar** la información de modo que cada página esté 
 
 [Layout Web Design](https://github.com/mgea/DIU/wiki/Layout-Web-Design)
 
-[CSS layout techniques](https://github.com/mgea/DIU/wiki/CSS-layout-techniques)
-[CSS Frameworks](https://github.com/mgea/DIU/wiki/CSS-Frameworks)
+* [CSS layout techniques](https://github.com/mgea/DIU/wiki/CSS-layout-techniques)
+* [CSS Frameworks](https://github.com/mgea/DIU/wiki/CSS-Frameworks)
 
 

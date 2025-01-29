@@ -7,4 +7,3 @@ Diseño de Interfaces de Usuario - Wiki page
 
 
 
-CCBYNCSA, mgea Enero 2025,

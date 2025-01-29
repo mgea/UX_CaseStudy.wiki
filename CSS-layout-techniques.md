@@ -13,7 +13,7 @@ Técnicas de diseño de layout CSS:
 
 https://bootcamp.laboratoria.la/es/topics/css/css/boxmodel-and-display
 
-Codepen: Interactive Box-model demo https://codepen.io/psande/pen/nKOJyX
+Codepen: Interactive Box-model demo https://codepen.io/mediaUX/pen/mybvvrN
 
 
 ## Posicionamiento 

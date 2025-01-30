@@ -25,4 +25,4 @@ Ref: https://blog.cloudboost.io/what-is-model-view-controller-124a9942246
 
 La parte cliente incluye cualquier interfaz de usuario o código front-end, mientras que la parte servidor se encarga del back-end, es decir el almacenamiento de datos, la lógica de negocio y la comunicación con servicios externos como procesadores de pagos o bases de datos.
 
-![http infrastructure|250](https://www.webopedia.com/wp-content/uploads/2021/10/http-infrastructure.png)
+![](https://www.webopedia.com/wp-content/uploads/2021/10/http-infrastructure.png)

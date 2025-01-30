@@ -11,7 +11,7 @@ Separación de responsabilidades:
 
 El patrón MVC fue una de las primeras ideas en el campo de las [interfaces gráficas de usuario](https://es.wikipedia.org/wiki/Interfaz_gr%C3%A1fica_de_usuario "Interfaz gráfica de usuario") y uno de los primeros trabajos en describir e implementar aplicaciones software en términos de sus diferentes funciones. [Wikipedia](https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador) 
 
-
+![MVC|150](https://miro.medium.com/v2/resize:fit:1400/1*fQKoYHz9RYOReJ3fDFeXQA.jpeg)
 En la actualidad, esa arquitectura puede sufrir modificaciones en función de las librerias que se usen para la Vista y el framework de desarrollo. 
 
 Ref: https://blog.cloudboost.io/what-is-model-view-controller-124a9942246
@@ -25,4 +25,6 @@ Ref: https://blog.cloudboost.io/what-is-model-view-controller-124a9942246
 
 La parte cliente incluye cualquier interfaz de usuario o código front-end, mientras que la parte servidor se encarga del back-end, es decir el almacenamiento de datos, la lógica de negocio y la comunicación con servicios externos como procesadores de pagos o bases de datos.
 
-![](https://www.webopedia.com/wp-content/uploads/2021/10/http-infrastructure.png)
+
+![](https://www.tutorialspoint.com/images/cgiarch.gif)
+

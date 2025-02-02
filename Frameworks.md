@@ -4,17 +4,17 @@
 ![](https://miro.medium.com/v2/resize:fit:1400/1*bho0kNrqPsAUBK1K2Wybxg.png))
 
 
-* [[React]]
+## [[React]]
 
   Es una librería para el diseño del UI que necesita además:
 
-* > Node.js
-*>  VS Code
-*>  Vite 
+* Node.js
+* VS Code
+* Vite 
 
-* [[Angular]]
+## [[Angular]]
 
-* [[Vue]] 
+## [[Vue]] 
 
 
 
